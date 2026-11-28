@@ -1,8 +1,8 @@
 {
   "sponsor": {
-    "enabled": false,
-    "label": "Sponsored",
+    "enabled": true,
+    "label": "Test Sponsor",
     "imageUrl": "",
-    "linkUrl": ""
+    "linkUrl": "https://toolcraftlab.blogspot.com"
   }
 }
