@@ -1,6 +1,6 @@
 
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloadUrl": "https://github.com/mhmd-ahsan/ClipForge-Releases/releases/latest",
   "notes": "Initial public release with 4K/2K timestamp clipping and zero-setup tools."
 }
