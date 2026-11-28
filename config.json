@@ -1,0 +1,8 @@
+{
+  "sponsor": {
+    "enabled": false,
+    "label": "Sponsored",
+    "imageUrl": "",
+    "linkUrl": ""
+  }
+}
